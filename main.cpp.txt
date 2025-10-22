@@ -1,0 +1,32 @@
+#include"Student.h"
+int main() {
+    //  default contructor with setter
+    student student1;
+    //parameterized constructor
+    student student2("Zohaib", 21, 24, 2.9);
+    //parameterized constructor
+    student student3("Nabeel", 21, 25, 3.7);
+    //default contructor
+    student student4;
+   
+    //  information for student1
+    student1.setName("kaif");
+    student1.setAge(20);
+    student1.setRollNo(23);
+    student1.setGpa(2.7);
+
+    // Displaying student information and grades
+    student1.displayInfo();
+    student1.displayGrade();
+
+    student2.displayInfo();
+    student2.displayGrade();
+
+    student3.displayInfo();
+    student3.displayGrade();
+
+    student4.displayInfo();
+    student4.displayGrade();
+
+    return 0;
+}

@@ -1,0 +1,47 @@
+#include"Student.h"
+// Default constrctor
+student::student() { 
+    name = "Unknown";
+    age = 0;
+    rollNo = 0;
+    gpa = 0.0;
+    cout << "Default constructor called." << endl;
+}
+// Parameterized constructor
+student::student(string n, int a, int r, float g) {
+    name = n; 
+    age = a;
+    rollNo = r;
+    gpa = g;
+    cout << "Parameterized constructor called for " << name << "." << endl;
+}
+
+// Destructor
+student::~student() {
+    cout << "Destructor called for " << name << "." << endl;
+}
+
+// Setter 
+void student::setName(string n) { name = n; };
+void student::setAge(int a) { age = a; };
+void student::setRollNo(int r) { rollNo = r; };
+void student::setGpa(float g) { gpa = g; };
+// Getters
+string student::getName() { return name; }
+int student::getAge() { return age; }
+int student::getRollNo() { return rollNo; }
+float student::getGpa() { return gpa; }
+//  student information
+void student::displayInfo() {
+    cout << "Student Information:" << endl;
+    cout << "Name: " << name << ", Age: " << age << ", Roll No: " << rollNo << ", GPA: " << gpa << endl;
+}
+
+//  student's grade
+void student::displayGrade() {
+    cout << "Grade for " << name << ": ";
+    if (gpa >= 3.5) cout << "A" << endl;
+    else if (gpa >= 2.5) cout << "B" << endl;
+    else if (gpa >= 1.5) cout << "C" << endl;
+    else cout << "D" << endl;
+}

@@ -1,0 +1,28 @@
+#pragma once
+#include <iostream>
+#include <string>
+using namespace std;
+class student {
+private:
+    string name;
+    int age;
+    int rollNo;
+    float gpa;
+public:
+    student();
+    student(string n, int a, int r, float g);
+    ~student();
+    void setName(string n);
+    void setAge(int a);
+    void setRollNo(int r);
+    void setGpa(float g);
+    string getName();
+    int getAge();
+    int getRollNo();
+    float getGpa();
+    void displayGrade();
+    void displayInfo();
+      
+   
+ 
+};
